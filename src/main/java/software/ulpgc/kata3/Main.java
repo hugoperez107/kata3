@@ -19,9 +19,9 @@ import java.util.List;
 public class Main {
     public static void main(String[] args) throws URISyntaxException, IOException, InterruptedException {
         UserStore userStore = new RandomUserStore(20);
+        UserDisplay userDisplay = new ConsoleUserDisplay();
         List<User> users = userStore.load();
-        UserResponseDto response = new UserResponseDto(users);
-        Gson gson = new GsonBuilder().setPrettyPrinting().create();
-        System.out.println(gson.toJson(response));
+        for (User user : users)
+            userDisplay.show(user);
     }
 }
