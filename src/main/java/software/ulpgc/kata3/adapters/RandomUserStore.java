@@ -64,7 +64,7 @@ public class RandomUserStore implements UserStore {
         return new User(
                 dto.name.first + " " + dto.name.last,
                 dto.email,
-                Instant.parse(dto.dob.date)
+                dto.dob.age
         );
     }
 

@@ -41,7 +41,7 @@ También se puede ejecutar directamente desde IntelliJ IDEA abriendo el proyecto
 
 ## Repetición de la kata y variación introducida
 
-La kata se desarrolló de forma incremental sobre la rama `develop` antes de integrarse en `main` en su versión original y se desarrollaron en total tres repeticiones mediante commits diferenciados en la rama `main`, manteniendo la estructura general pero con ligeras variaciones en los campos seleccionados, usando otros campos como la edad y el género del usuario.
+La kata se desarrolló de forma incremental sobre la rama `develop` antes de integrarse en `main` en su versión original y se desarrollaron en total tres repeticiones mediante commits diferenciados en la rama `main`, manteniendo la estructura general pero con ligeras variaciones en los campos seleccionados, usando otros campos como la edad y el email del usuario, y filtrando por género y nacionalidad.
 
 ## Evidencias de verificación y pruebas realizadas
 
