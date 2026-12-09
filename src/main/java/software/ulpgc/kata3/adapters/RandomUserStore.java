@@ -27,7 +27,7 @@ public class RandomUserStore implements UserStore {
     @Override
     public List<User> load() {
         try {
-            return loadFrom(new URI("https://randomuser.me/api?results=" + size));
+            return loadFrom(new URI("https://randomuser.me/api?results=" + size + "&gender=female&nat=es"));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }

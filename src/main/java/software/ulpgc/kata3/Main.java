@@ -18,10 +18,10 @@ import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws URISyntaxException, IOException, InterruptedException {
-        UserStore userStore = new RandomUserStore(20);
-        UserDisplay userDisplay = new ConsoleUserDisplay();
+        UserStore userStore = new RandomUserStore(5);
         List<User> users = userStore.load();
-        for (User user : users)
-            userDisplay.show(user);
+        UserResponseDto response = new UserResponseDto(users);
+        Gson gson = new GsonBuilder().setPrettyPrinting().create();
+        System.out.println(gson.toJson(response));
     }
 }

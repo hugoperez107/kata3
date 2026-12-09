@@ -14,7 +14,7 @@ Dependencias externas: `com.google.code.gson:gson:2.15.0` (deserialización de r
 
 ## Estructura de la entrega y clases principales
 
-El código fuente sigue la estructura estándar de Maven bajo el paquete `software.ulpgc.kata2`, organizado en las ramas `main` (entrega estable) y `develop` (desarrollo incremental):
+El código fuente sigue la estructura estándar de Maven bajo el paquete `software.ulpgc.kata3`, organizado en las ramas `main` (entrega estable) y `develop` (desarrollo incremental):
 
 `pom.xml`: Descriptor del proyecto Maven configurado para compilar con Java 25 y codificación UTF-8.
 `.gitignore`: Exclusión de archivos en git.
@@ -41,7 +41,7 @@ También se puede ejecutar directamente desde IntelliJ IDEA abriendo el proyecto
 
 ## Repetición de la kata y variación introducida
 
-La kata se desarrolló de forma incremental sobre la rama `develop` antes de integrarse en `main` en su versión original y se desarrollaron en total tres repeticiones mediante repositorios clonados del original, manteniendo la estructura general pero con ligeras variaciones en los campos seleccionados, usando otros campos como la edad y el género del usuario.
+La kata se desarrolló de forma incremental sobre la rama `develop` antes de integrarse en `main` en su versión original y se desarrollaron en total tres repeticiones mediante commits diferenciados en la rama `main`, manteniendo la estructura general pero con ligeras variaciones en los campos seleccionados, usando otros campos como la edad y el género del usuario.
 
 ## Evidencias de verificación y pruebas realizadas
 
