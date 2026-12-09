@@ -27,7 +27,7 @@ public class RandomUserStore implements UserStore {
     @Override
     public List<User> load() {
         try {
-            return loadFrom(new URI("https://randomuser.me/api?results=" + size + "&gender=female&nat=es"));
+            return loadFrom(new URI("https://randomuser.me/api?results=" + size));
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
@@ -63,6 +63,7 @@ public class RandomUserStore implements UserStore {
     private User toUser(UserDto dto) {
         return new User(
                 dto.name.first + " " + dto.name.last,
+                dto.email,
                 Instant.parse(dto.dob.date)
         );
     }

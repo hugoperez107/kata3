@@ -21,10 +21,12 @@ public class UserResponseDto {
 
     public static class UserOutputDto {
         public String name;
+        public String email;
         public String birthday;
 
         public UserOutputDto(User user) {
             this.name = user.name();
+            this.email = user.email();
             this.birthday = user.birthday().toString();
         }
     }
